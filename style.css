@@ -1,0 +1,252 @@
+@import url("https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  overflow-x: hidden;
+}
+header {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 24px 0px 24px;
+}
+.po {
+  all: unset;
+  background-color: #e8eff2;
+  width: 122px;
+  height: 26px;
+  text-align: center;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: #162542;
+  padding: 11px 13px 11px 13px;
+  font-family: "Barlow";
+}
+.po2 {
+  background-color: #f16718;
+  color: #e8eff2;
+  margin-right: 52px;
+}
+.s1 {
+  display: flex;
+  flex-direction: column;
+  gap: 64px;
+  margin-top: 64px;
+}
+.image-row {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-top: 24px;
+}
+
+#d2 {
+  width: 130px;
+  height: 180px;
+}
+
+#d3 {
+  width: 220px;
+  height: 193px;
+}
+#H1 {
+  font-family: "Barlow";
+  text-align: center;
+  font-weight: 900;
+  font-size: 32px;
+  padding: 0px 24px 0px 24px;
+}
+#p3 {
+  font-family: "Barlow";
+  font-weight: 500;
+  font-size: 16px;
+  text-align: center;
+  padding: 0px 24px 0px 24px;
+}
+.Boxicon {
+  width: 65px;
+  height: 65px;
+}
+.Boxheader {
+  font-weight: 900;
+  font-family: "Barlow";
+  font-size: 24px;
+  text-align: center;
+  margin: 48px 0px 0px 0px;
+}
+.Boxtext {
+  font-weight: 500;
+  font-family: "Barlow";
+  font-size: 16px;
+  text-align: center;
+  margin: 24px 0px 0px 0px;
+}
+#P1 {
+  color: #7b8bad;
+  font-weight: 500;
+  font-family: "Barlow";
+  font-size: 16px;
+  text-align: center;
+  margin-top: 96px;
+}
+.box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.s2 {
+  display: grid;
+  row-gap: 64px;
+  grid-template-columns: repeat(1, 1fr);
+  padding: 0px 24px 0px 24px;
+  margin-top: 133px;
+}
+.div1 {
+  display: flex;
+  flex-direction: column;
+  font-family: "Barlow";
+}
+#h11 {
+  font-weight: 900;
+  font-size: 48px;
+  margin-top: 0;
+  margin-bottom: 32px;
+}
+.imgdiv {
+  display: flex;
+  flex-direction: row;
+  justify-content: end;
+}
+#p1 {
+  color: #7b8bad;
+  font-size: 16px;
+  font-weight: 500;
+  font-family: "Barlow";
+  margin-top: 0px;
+  margin-bottom: 32px;
+}
+#release {
+  color: #7b8bad;
+  font-size: 16px;
+  font-weight: 500;
+  font-family: "Barlow";
+  text-transform: uppercase;
+}
+@media (min-width: 768px) {
+  header {
+    padding-top: 40px;
+    padding-left: 40px;
+    padding-right: 40px;
+  }
+  .s1 {
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 70px;
+    padding-left: 40px;
+  }
+
+  .s2 {
+    grid-template-columns: repeat(2, 1fr);
+    column-gap: 70px;
+    row-gap: 70px;
+    padding: 0px 90px 0px 40px;
+  }
+
+  .box {
+    align-items: start;
+  }
+  .Boxheader {
+    text-align: left;
+  }
+  .Boxtext {
+    text-align: left;
+  }
+  .div1 {
+    display: flex;
+    flex-direction: row;
+    text-align: center;
+  }
+  .Keyboard2 {
+    width: 214px;
+    height: 320px;
+    margin: 0px 0px 72px 39px;
+  }
+  .keyboard3 {
+    width: 445px;
+    height: 320px;
+    margin: 0px 40px 72px 30px;
+  }
+  .image-row {
+    justify-content: space-around;
+    align-items: center;
+  }
+  #H1 {
+    margin: 0px 0px 0px 0px;
+  }
+  .riv {
+    text-align: left;
+    font-family: "Barlow";
+  }
+}
+
+@media (min-width: 1024px) {
+  header {
+    padding: 55px 165px 0px 165px;
+  }
+  .s2 {
+    grid-template-columns: repeat(4, 1fr);
+    column-gap: 30px;
+    padding: 0px 165px 0px 165px;
+  }
+  .po:hover {
+    background-color: #162542;
+    color: #e8eff2;
+    cursor: pointer;
+  }
+  .s3 {
+    display: flex;
+    flex-direction: row;
+  }
+  .div1 {
+    flex-direction: column;
+    text-align: center;
+    margin: 142px 88px 0px 0px;
+  }
+  .Keyboard2 {
+    width: 255px;
+    height: 480px;
+  }
+  .keyboard3 {
+    width: 455px;
+    height: 480px;
+  }
+  .po2:hover {
+    background-color: #ff9b62;
+    color: #ffffff;
+    cursor: pointer;
+  }
+  .s1 {
+    padding-left: 164px;
+    padding-right: 164px;
+    align-items: center;
+  }
+  .riv {
+    width: 445px;
+  }
+  #h11 {
+    text-transform: uppercase;
+  }
+  .div1{
+    width: 255px;
+    margin-left: 125px;
+  }
+  .image-row {
+    padding-left: 165px;
+  }
+}
